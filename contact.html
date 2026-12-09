@@ -1,36 +1,60 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
 
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Contact | Nancy Mbula Joseph</title>
 
-    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
           rel="stylesheet">
-
-    <!-- Font Awesome -->
 
     <link rel="stylesheet"
           href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 
-    <link rel="stylesheet"
-          href="style.css">
+    <style>
+        .whatsapp-contact-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #25D366;
+            color: white;
+            padding: 13px 22px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 15px;
+            transition: 0.3s ease;
+        }
+
+        .whatsapp-contact-btn:hover {
+            background: #1da851;
+            transform: translateY(-3px);
+        }
+
+        .whatsapp-contact-btn i {
+            font-size: 20px;
+        }
+
+        .contact-card a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .contact-card a:hover {
+            color: #25D366;
+        }
+    </style>
 
 </head>
 
@@ -39,72 +63,71 @@
 <div class="container">
 
     <!-- NAVBAR -->
-
     <nav class="navbar">
 
         <div class="logo">
-
             <h2>Nancy.</h2>
-
         </div>
 
         <ul class="nav-links">
-
             <li><a href="index.html">Home</a></li>
-
             <li><a href="about.html">About</a></li>
-
             <li><a href="projects.html">Projects</a></li>
-
             <li><a href="certificates.html">Certificates</a></li>
-
             <li><a href="contact.html" class="active">Contact</a></li>
-
         </ul>
 
     </nav>
 
     <!-- PAGE HEADER -->
-
     <section class="page-header">
 
         <h1>Contact Me</h1>
 
         <p>
-
             Interested in working together?
             Feel free to reach out through any of the methods below.
-
         </p>
 
     </section>
 
+    <!-- CONTACT SECTION -->
     <section class="contact-section">
 
         <!-- CONTACT DETAILS -->
-
         <div class="contact-info">
 
+            <!-- EMAIL -->
             <div class="contact-card">
 
                 <i class="fas fa-envelope"></i>
 
                 <h3>Email</h3>
 
-                <p>nancymbula3@gmail.com</p>
+                <p>
+                    <a href="mailto:nancymbula3@gmail.com">
+                        nancymbula3@gmail.com
+                    </a>
+                </p>
 
             </div>
 
+            <!-- PHONE -->
             <div class="contact-card">
 
                 <i class="fas fa-phone"></i>
 
                 <h3>Phone</h3>
 
-                <p>+254 795 503071</p>
+                <p>
+                    <a href="tel:+254795503071">
+                        +254 795 503071
+                    </a>
+                </p>
 
             </div>
 
+            <!-- LOCATION -->
             <div class="contact-card">
 
                 <i class="fas fa-location-dot"></i>
@@ -115,16 +138,24 @@
 
             </div>
 
+            <!-- GITHUB -->
             <div class="contact-card">
 
                 <i class="fab fa-github"></i>
 
                 <h3>GitHub</h3>
 
-                <p>github.com/nancy-mbula</p>
+                <p>
+                    <a href="https://github.com/nancy-mbula"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        github.com/nancy-mbula
+                    </a>
+                </p>
 
             </div>
 
+            <!-- LINKEDIN -->
             <div class="contact-card">
 
                 <i class="fab fa-linkedin"></i>
@@ -135,10 +166,30 @@
 
             </div>
 
+            <!-- WHATSAPP -->
+            <div class="contact-card">
+
+                <i class="fab fa-whatsapp" style="color: #25D366;"></i>
+
+                <h3>WhatsApp</h3>
+
+                <p>+254 795 503071</p>
+
+                <a href="https://wa.me/254795503071?text=Hello%20Nancy,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="whatsapp-contact-btn">
+
+                    <i class="fab fa-whatsapp"></i>
+                    Chat with me
+
+                </a>
+
+            </div>
+
         </div>
 
         <!-- CONTACT FORM -->
-
         <div class="contact-form">
 
             <h2>Send Me a Message</h2>
@@ -170,37 +221,59 @@
                     placeholder="Write your message..."
                     required></textarea>
 
-                <button
-                    type="submit"
-                    class="btn">
+                <button type="submit" class="btn">
 
                     <i class="fas fa-paper-plane"></i>
-
                     Send Message
 
                 </button>
 
             </form>
-                        </form>
 
         </div>
 
     </section>
 
-    <!-- ================= FOOTER ================= -->
-
+    <!-- FOOTER -->
     <footer class="footer">
 
         <p>
-
             © 2026 Nancy Mbula Joseph. All Rights Reserved.
-
         </p>
 
     </footer>
 
 </div>
 
-</body>
 
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/254795503071?text=Hello%20Nancy,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Nancy on WhatsApp"
+   style="
+       position: fixed !important;
+       right: 25px !important;
+       bottom: 25px !important;
+       width: 60px !important;
+       height: 60px !important;
+       display: flex !important;
+       align-items: center !important;
+       justify-content: center !important;
+       background-color: #25D366 !important;
+       color: #ffffff !important;
+       border-radius: 50% !important;
+       font-size: 32px !important;
+       text-decoration: none !important;
+       z-index: 999999 !important;
+       box-shadow: 0 5px 18px rgba(0,0,0,0.25) !important;
+   ">
+
+    <i class="fab fa-whatsapp"
+       style="color: white !important; font-size: 32px !important; margin: 0 !important;"></i>
+
+</a>
+</a>
+
+</body>
 </html>

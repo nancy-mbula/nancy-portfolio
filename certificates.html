@@ -1,418 +1,730 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Certificates | Nancy Mbula Joseph</title>
+    <title>Certifications & Qualifications | Nancy Mbula Joseph</title>
 
-    <!-- Google Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
         rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet"
         href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- Main CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .credentials-page {
+            padding-bottom: 60px;
+        }
+
+        .credentials-header {
+            text-align: center;
+            max-width: 760px;
+            margin: 65px auto 55px;
+            padding: 0 20px;
+        }
+
+        .credentials-header .eyebrow {
+            display: inline-block;
+            color: #2563eb;
+            background: #eaf1ff;
+            padding: 8px 17px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        .credentials-header h1 {
+            font-size: clamp(32px, 5vw, 48px);
+            font-weight: 800;
+            color: #1e293b;
+            margin-bottom: 16px;
+        }
+
+        .credentials-header p {
+            color: #64748b;
+            font-size: 15px;
+            line-height: 1.9;
+        }
+
+        .credentials-section {
+            margin: 0 auto 55px;
+            max-width: 1250px;
+            padding: 0 25px;
+        }
+
+        .credentials-section-heading {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .credentials-section-heading .heading-icon {
+            width: 43px;
+            height: 43px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #eaf1ff;
+            color: #2563eb;
+            font-size: 18px;
+        }
+
+        .credentials-section-heading h2 {
+            color: #1e293b;
+            font-size: 21px;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .credentials-section-heading p {
+            color: #94a3b8;
+            font-size: 12px;
+            margin-top: 3px;
+        }
+
+        .credentials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .credential-card {
+            background: #ffffff;
+            border: 1px solid #e8edf4;
+            border-radius: 15px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            min-height: 245px;
+            box-shadow: 0 5px 20px rgba(15, 23, 42, 0.04);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .credential-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.09);
+        }
+
+        .credential-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+
+        .credential-icon {
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background: #eff6ff;
+            color: #2563eb;
+            font-size: 21px;
+        }
+
+        .credential-category {
+            font-size: 10px;
+            font-weight: 600;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            color: #64748b;
+            background: #f1f5f9;
+            padding: 7px 10px;
+            border-radius: 20px;
+        }
+
+        .credential-card h3 {
+            font-size: 17px;
+            line-height: 1.5;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 9px;
+        }
+
+        .credential-card .issuer {
+            font-size: 13px;
+            line-height: 1.7;
+            color: #64748b;
+            margin-bottom: 22px;
+        }
+
+        .credential-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .credential-actions a {
+            flex: 1;
+            min-height: 42px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 12px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            font-weight: 600;
+            transition: 0.2s ease;
+        }
+
+        .credential-actions .view-btn {
+            color: #ffffff;
+            background: #1e293b;
+            border: 1px solid #1e293b;
+        }
+
+        .credential-actions .view-btn:hover {
+            background: #2563eb;
+            border-color: #2563eb;
+        }
+
+        .credential-actions .download-btn {
+            color: #1e293b;
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+        }
+
+        .credential-actions .download-btn:hover {
+            color: #2563eb;
+            border-color: #2563eb;
+            background: #eff6ff;
+        }
+
+        .credentials-note {
+            max-width: 1200px;
+            margin: 0 auto 45px;
+            padding: 18px 22px;
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            color: #64748b;
+            font-size: 13px;
+            line-height: 1.7;
+        }
+
+        .credentials-note i {
+            color: #2563eb;
+            font-size: 20px;
+        }
+
+        @media (max-width: 950px) {
+            .credentials-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        @media (max-width: 600px) {
+            .credentials-header {
+                margin: 45px auto 35px;
+            }
+
+            .credentials-section {
+                padding: 0 16px;
+                margin-bottom: 40px;
+            }
+
+            .credentials-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+
+            .credential-card {
+                min-height: 220px;
+                padding: 21px;
+            }
+
+            .credentials-section-heading h2 {
+                font-size: 18px;
+            }
+
+            .credentials-note {
+                margin: 0 16px 35px;
+            }
+        }
+    </style>
 
 </head>
 
 <body>
 
-    <div class="container">
+<div class="container credentials-page">
 
-        <!-- ================= NAVBAR ================= -->
+    <!-- NAVBAR -->
+    <nav class="navbar">
 
-        <nav class="navbar">
+        <a href="index.html" class="logo">
+            <span>N</span>ancy.
+        </a>
 
-            <a href="index.html" class="logo">
-                <span>N</span>ancy.
-            </a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="certificates.html" class="active">Certificates</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-            <ul class="nav-links">
+        <a href="docs/NANCY MBULA JOSEPH_CV.pdf" class="nav-btn" download>
+            <i class="fa-solid fa-download"></i>
+            Resume
+        </a>
 
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="certificates.html" class="active">Certificates</a></li>
-                <li><a href="contact.html">Contact</a></li>
+    </nav>
 
-            </ul>
 
-            <a href="docs/NANCY MBULA JOSEPH_CV.pdf" class="nav-btn" download>
+    <!-- PAGE HEADER -->
+    <header class="credentials-header">
 
-                <i class="fa-solid fa-download"></i>
+        <span class="eyebrow">Professional Development</span>
 
-                Resume
+        <h1>Certifications & Qualifications</h1>
 
-            </a>
+        <p>
+            My academic qualifications and professional training reflect
+            my commitment to continuous learning and growth in software
+            engineering, cybersecurity, data analytics and information
+            technology.
+        </p>
 
-        </nav>
+    </header>
 
-        <!-- ================= PAGE HEADER ================= -->
 
-        <section class="page-header">
+    <!-- PROFESSIONAL CERTIFICATIONS -->
+    <section class="credentials-section">
 
-            <h1>My Certificates</h1>
+        <div class="credentials-section-heading">
 
-            <p>
+            <div class="heading-icon">
+                <i class="fa-solid fa-award"></i>
+            </div>
 
-                Below are my academic qualifications and professional
-                certifications demonstrating my skills in Software
-                Development, Cybersecurity, Linux Administration,
-                SQL, Data Analytics and DevOps.
+            <div>
+                <h2>Professional Certifications & Training</h2>
+                <p>Technical training and professional development</p>
+            </div>
 
-            </p>
+        </div>
 
-        </section>
 
-        <!-- ================= CERTIFICATES ================= -->
+        <div class="credentials-grid">
 
-        <section class="certificate-grid">
 
-            <!-- ================= CARD 1 ================= -->
+            <!-- CYBERSECURITY -->
+            <article class="credential-card">
 
-            <div class="certificate-card">
-                <i class="fa-solid fa-shield-halved certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <span class="credential-category">Cybersecurity</span>
+                </div>
+
                 <h3>Cybersecurity</h3>
-                <p>
 
+                <p class="issuer">
                     Airtel Africa Foundation – Tech For Her
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula_cybersecurity.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula_cybersecurity.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- ================= CARD 2 ================= -->
 
-            <div class="certificate-card">
+            <!-- LINUX -->
+            <article class="credential-card">
 
-                <i class="fa-brands fa-linux certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-brands fa-linux"></i>
+                    </div>
+                    <span class="credential-category">Systems</span>
+                </div>
 
                 <h3>Linux Administration</h3>
 
-                <p>
-
+                <p class="issuer">
                     Airtel Africa Foundation – Tech For Her
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula_Linux Administration.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula_Linux Administration.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- ================= CARD 3 ================= -->
 
-            <div class="certificate-card">
+            <!-- SQL -->
+            <article class="credential-card">
 
-                <i class="fa-solid fa-database certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <span class="credential-category">Databases</span>
+                </div>
 
                 <h3>SQL & Database Management</h3>
 
-                <p>
-
+                <p class="issuer">
                     Airtel Africa Foundation – Tech For Her
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula_SQL and DBA.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula_SQL and DBA.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- ================= CARD 4 ================= -->
 
-            <div class="certificate-card">
+            <!-- DATA ANALYTICS -->
+            <article class="credential-card">
 
-                <i class="fa-solid fa-chart-line certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <span class="credential-category">Analytics</span>
+                </div>
 
                 <h3>Data Analytics</h3>
 
-                <p>
-
+                <p class="issuer">
                     Airtel Africa Foundation – Tech For Her
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula_Data Analytics.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula_Data Analytics.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- ================= CARD 5 ================= -->
 
-            <div class="certificate-card">
+            <!-- DEVOPS -->
+            <article class="credential-card">
 
-                <i class="fa-solid fa-gears certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <span class="credential-category">Development</span>
+                </div>
 
                 <h3>DevOps</h3>
 
-                <p>
-
+                <p class="issuer">
                     Airtel Africa Foundation – Tech For Her
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula_Dev Ops.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula_Dev Ops.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
-                        <!-- ================= CARD 6 ================= -->
+            </article>
 
-            <div class="certificate-card">
 
-                <i class="fa-solid fa-graduation-cap certificate-icon"></i>
+            <!-- COMPTIA -->
+            <article class="credential-card">
 
-                <h3>Bachelor of Science in Information Technology</h3>
-
-                <p>
-
-                    Meru University of Science and Technology
-
-                </p>
-
-                <div class="certificate-buttons">
-
-                    <a href="docs/Degree Certificate.pdf"
-                        target="_blank"
-                        class="btn">
-
-                        View
-
-                    </a>
-
-                    <a href="docs/Degree Certificate.pdf"
-                        download
-                        class="btn-outline">
-
-                        Download
-
-                    </a>
-
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <span class="credential-category">Cybersecurity</span>
                 </div>
-
-            </div>
-
-            <!-- ================= CARD 7 ================= -->
-
-            <div class="certificate-card">
-
-                <i class="fa-solid fa-school certificate-icon"></i>
-
-                <h3>KCSE Certificate</h3>
-
-                <p>
-
-                    Kenya Certificate of Secondary Education
-
-                </p>
-
-                <div class="certificate-buttons">
-
-                    <a href="docs/KCSE CERTIFICATE.pdf"
-                        target="_blank"
-                        class="btn">
-
-                        View
-
-                    </a>
-
-                    <a href="docs/KCSE CERTIFICATE.pdf"
-                        download
-                        class="btn-outline">
-
-                        Download
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- ================= CARD 8 ================= -->
-
-            <div class="certificate-card">
-
-                <i class="fa-solid fa-user-shield certificate-icon"></i>
 
                 <h3>CompTIA Security+</h3>
 
-                <p>
-
+                <p class="issuer">
                     Acyberschool
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Acyberschool Certificate of Completion .pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Acyberschool Certificate of Completion .pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
-            </div>
+            </article>
 
-            <!-- ================= CARD 9 ================= -->
 
-            <div class="certificate-card">
+            <!-- DATA BREED AFRICA -->
+            <article class="credential-card">
 
-                <i class="fa-solid fa-chart-pie certificate-icon"></i>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-chart-pie"></i>
+                    </div>
+                    <span class="credential-category">Analytics</span>
+                </div>
 
                 <h3>Data Analytics</h3>
 
-                <p>
-
+                <p class="issuer">
                     Data Breed Africa
-
                 </p>
 
-                <div class="certificate-buttons">
+                <div class="credential-actions">
 
                     <a href="docs/Nancy Mbula Joseph_Data Analytics.pdf"
                         target="_blank"
-                        class="btn">
-
-                        View
-
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
                     </a>
 
                     <a href="docs/Nancy Mbula Joseph_Data Analytics.pdf"
                         download
-                        class="btn-outline">
-
-                        Download
-
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
                     </a>
 
                 </div>
 
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACADEMIC QUALIFICATIONS -->
+    <section class="credentials-section">
+
+        <div class="credentials-section-heading">
+
+            <div class="heading-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
             </div>
 
-        </section>
+            <div>
+                <h2>Academic Qualifications</h2>
+                <p>Formal education and academic achievements</p>
+            </div>
 
-        <!-- ================= FOOTER ================= -->
+        </div>
 
-        <footer class="footer">
 
-            <p>
+        <div class="credentials-grid">
 
-                © 2026 Nancy Mbula Joseph. All Rights Reserved.
 
-            </p>
+            <!-- DEGREE -->
+            <article class="credential-card">
 
-        </footer>
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <span class="credential-category">University</span>
+                </div>
 
-    </div>
+                <h3>Bachelor of Science in Information Technology</h3>
+
+                <p class="issuer">
+                    Meru University of Science and Technology
+                </p>
+
+                <div class="credential-actions">
+
+                    <a href="docs/Degree Certificate.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
+                    </a>
+
+                    <a href="docs/Degree Certificate.pdf"
+                        download
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- KCSE -->
+            <article class="credential-card">
+
+                <div class="credential-top">
+                    <div class="credential-icon">
+                        <i class="fa-solid fa-school"></i>
+                    </div>
+                    <span class="credential-category">Secondary</span>
+                </div>
+
+                <h3>KCSE Certificate</h3>
+
+                <p class="issuer">
+                    Kenya Certificate of Secondary Education
+                </p>
+
+                <div class="credential-actions">
+
+                    <a href="docs/KCSE CERTIFICATE.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="view-btn">
+                        <i class="fa-regular fa-eye"></i> View
+                    </a>
+
+                    <a href="docs/KCSE CERTIFICATE.pdf"
+                        download
+                        class="download-btn">
+                        <i class="fa-solid fa-download"></i> Download
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 Nancy Mbula Joseph. All Rights Reserved.
+        </p>
+
+    </footer>
+
+</div>
+
+
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a href="https://wa.me/254795503071?text=Hello%20Nancy,%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20get%20in%20touch."
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat with Nancy on WhatsApp"
+   style="
+       position: fixed !important;
+       right: 25px !important;
+       bottom: 25px !important;
+       width: 60px !important;
+       height: 60px !important;
+       display: flex !important;
+       align-items: center !important;
+       justify-content: center !important;
+       background-color: #25D366 !important;
+       color: #ffffff !important;
+       border-radius: 50% !important;
+       font-size: 32px !important;
+       text-decoration: none !important;
+       z-index: 999999 !important;
+       box-shadow: 0 5px 18px rgba(0,0,0,0.25) !important;
+   ">
+
+    <i class="fab fa-whatsapp"
+       style="color: white !important; font-size: 32px !important; margin: 0 !important;"></i>
+
+</a>
+
 
 </body>
-
 </html>
